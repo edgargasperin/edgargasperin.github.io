@@ -26,7 +26,7 @@ Joshua Davy Castillo (PhD)  @ ICN-UNAM
 
 Diego Quiñones Mejia y Ronaldo Alexis Salvatierra Baldeón (servicio social)  @ UNAM - UNMSM (Perú)
 
-Angel Daniel Cruz Flores (servicio social) @ ICM-Fciencias-UNAM
+Angel Daniel Cruz Flores (servicio social) @ ICN-F-Ciencias-UNAM
 
 Dr Miguel Duarte. Postdoc project  @ IST
 
