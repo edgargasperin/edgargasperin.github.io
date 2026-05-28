@@ -2,6 +2,9 @@
 
 My research is concerned with the analysis of global properties of solutions to the Einstein field equations and the inclusion of the conformal boundary in the initial value problem in General Relativity.
 
+## Página personal (en español) 
+[página personal](https://edgargasperin.github.io/pagina_personal/)
+
 # Academic trajectory
 
 Researcher at Institute of Nuclear Sciences at UNAM [(ICN-UNAM)](https://www.nucleares.unam.mx/index.php).
