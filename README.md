@@ -22,6 +22,12 @@ BSc Physics, Universidad Nacional Autónoma de México. cdmx, Mex.
 
 ## Supervision
 
+Joshua Davy Castillo (PhD)  @ ICN-UNAM
+
+Diego Quiñones Mejia y Ronaldo Alexis Salvatierra Baldeón (servicio social)  @ UNAM - UNMSM (Perú)
+
+Angel Daniel Cruz Flores (servicio social) @ ICM-Fciencias-UNAM
+
 Dr Miguel Duarte. Postdoc project  @ IST
 
 Dr. Mariem Magdy Ali Mohamed. Postdoc project  @IST
