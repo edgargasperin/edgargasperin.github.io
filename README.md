@@ -25,7 +25,7 @@ BSc Physics, Universidad Nacional Autónoma de México. cdmx, Mex.
 
 ## Supervision
 
-Joshua Davy Castillo (PhD)  @ ICN-UNAM
+Joshua Davy Castillo (prospective PhD ~2027)  @ ICN-UNAM
 
 Diego Quiñones Mejia y Ronaldo Alexis Salvatierra Baldeón (servicio social)  @ UNAM - UNMSM (Perú)
 
