@@ -27,9 +27,11 @@ BSc Physics, Universidad Nacional Autónoma de México. cdmx, Mex.
 
 Joshua Davy Castillo (prospective PhD to start in 2027)  @ ICN-UNAM
 
-Diego Quiñones Mejia y Ronaldo Alexis Salvatierra Baldeón (servicio social)  @ UNAM - UNMSM (Perú)
+Fernando Castellanos Bravo (servicio social) @ ICN-F-Ciencias-UNAM
 
 Angel Daniel Cruz Flores (servicio social) @ ICN-F-Ciencias-UNAM
+
+Diego Quiñones Mejia y Ronaldo Alexis Salvatierra Baldeón (servicio social)  @ UNAM - UNMSM (Perú)
 
 Dr Miguel Duarte. Postdoc project  @ IST
 
