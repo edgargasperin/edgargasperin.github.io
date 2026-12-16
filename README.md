@@ -25,7 +25,7 @@ BSc Physics, Universidad Nacional Autónoma de México. cdmx, Mex.
 
 ## Supervision
 
-Joshua Davy Castillo  @ ICN-UNAM
+Joshua Davy Castillo (PhD thesis. Starting in 2027)  @ ICN-UNAM
 
 Fernando Castellanos Bravo (servicio social) @ ICN-F-Ciencias-UNAM
 
